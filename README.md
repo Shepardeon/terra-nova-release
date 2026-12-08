@@ -1,20 +1,20 @@
 # Terra Nova
 
-Jeu de colonisation hexagonale entre amis, en ligne. Installation et mises à jour par le launcher.
+Jeu de colonisation entre amis, en ligne. Le launcher l'installe et le met à jour.
 
-## 1.0.0-rc2 — 2026-12-08
+## 1.0.0-rc2 (8 décembre 2026)
 
-- Terra Nova s'installe et se met à jour par le launcher : plus de zip à décompresser à la main.
-- Profils, réglages et sauvegardes sont désormais rangés dans `%APPDATA%\.terranova\data`. Ceux de la version précédente sont repris tout seuls au premier lancement.
-- Téléchargement plus léger : les fichiers inutiles au jeu ne sont plus livrés.
+- Le jeu s'installe et se met à jour avec le launcher, plus besoin de décompresser un zip.
+- Les profils, réglages et sauvegardes sont maintenant dans `%APPDATA%\.terranova\data`. Ceux de l'ancienne version sont récupérés au premier lancement.
+- Le téléchargement est plus léger.
 
-## 1.0.0-rc1 — 2026-12-07
+## 1.0.0-rc1 (7 décembre 2026)
 
-Première version jouable en entier.
+Première version complète.
 
-- Parties de 3 ou 4 joueurs en ligne (code d'invitation ou parties publiques), en réseau local, ou en local contre des bots.
-- Reconnexion automatique, sauvegarde et reprise des parties.
-- Plateau en 3D, quatre civilisations qui traversent les âges selon leur Prestige.
-- Marché pour les échanges, Codex et Conseiller pour apprendre les règles.
-- Options audio et vidéo, mode daltonien, vitesse des animations.
-- Statut Discord de la partie en cours.
+- Parties à 3 ou 4 en ligne (avec un code ou dans la liste des parties publiques), en réseau local ou contre des bots.
+- Si tu perds la connexion, tu peux revenir dans la partie. Les parties se sauvegardent et se reprennent plus tard.
+- Plateau en 3D, avec quatre civilisations qui changent d'âge à mesure qu'elles gagnent du Prestige.
+- Un marché pour échanger, le Codex et le Conseiller pour apprendre les règles.
+- Réglages du son et de l'image, mode daltonien, vitesse des animations.
+- Discord affiche la partie en cours.
