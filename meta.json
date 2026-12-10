@@ -1,10 +1,10 @@
 {
     "game":  {
-                 "version":  "1.0.0",
+                 "version":  "1.0.1",
                  "date":  "2026-12-10",
-                 "url":  "https://github.com/Shepardeon/terra-nova-release/releases/download/v1.0.0/TerraNova-1.0.0.zip",
-                 "size":  114399354,
-                 "sha256":  "32ec8dba6348121b4db3725435bfcc02ccec01964bff91fb993d1515ba5d3b00"
+                 "url":  "https://github.com/Shepardeon/terra-nova-release/releases/download/v1.0.1/TerraNova-1.0.1.zip",
+                 "size":  114475871,
+                 "sha256":  "c83dc3b7099143b5df3705a6a9ddec1de6bbe3992f6bd09f822951ec7b60a170"
              },
     "launcher":  {
                      "version":  "1.0.2",
