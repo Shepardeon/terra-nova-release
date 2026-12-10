@@ -2,6 +2,24 @@
 
 Jeu de colonisation entre amis, en ligne. Le launcher l'installe et le met à jour.
 
+## 1.0.1 (10 décembre 2026)
+
+### Nouveautés
+
+- Âge de chaque joueur affiché en chiffre romain sur sa carte.
+- Les moutons broutent dans les pâturages.
+
+### Améliorations
+
+- Interface plus nette en 1920x1080.
+- Textes plus courts et plus directs.
+- Onglets espacés et alignés (options, fin de partie).
+- Dos de carte net pendant la pioche.
+
+### Corrections
+
+- Un clic sur le bouton profil ouvert le ferme sans le rouvrir.
+
 ## 1.0.0 (10 décembre 2026)
 
 ### Nouveautés
