@@ -2,6 +2,30 @@
 
 Jeu de colonisation entre amis, en ligne. Le launcher l'installe et le met à jour.
 
+## 1.0.0 (10 décembre 2026)
+
+### Nouveautés
+
+- Huit couleurs de joueur au choix.
+- Menu de partie sur Échap.
+- Dernières constructions et cases productrices mises en évidence.
+- Animation de pioche des cartes Savoir.
+- Moutons sur les pâturages.
+
+### Améliorations
+
+- Les bots attendent la fin des animations.
+- Dés plus lents.
+- Main en rouge au-delà de 7 cartes.
+- Écran de fin : meilleur score de chaque colonne marqué.
+- Infobulles moins larges.
+
+### Corrections
+
+- Le marché se vide après un échange.
+- Les parties terminées ne restent plus dans les sauvegardes.
+- Marge manquante dans les onglets de l'écran de fin.
+
 ## 1.0.0-rc2 (8 décembre 2026)
 
 - Le jeu s'installe et se met à jour avec le launcher, plus besoin de décompresser un zip.
