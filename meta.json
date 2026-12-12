@@ -7,10 +7,10 @@
                  "sha256":  "f0d96d90f3cd882f62a8257c871a88cb09cbda1e6ddcedb964474f42075db723"
              },
     "launcher":  {
-                     "version":  "1.0.3",
-                     "date":  "2026-12-10",
-                     "url":  "https://github.com/Shepardeon/terra-nova-release/releases/download/launcher-v1.0.3/TerraNovaLauncher.exe",
-                     "size":  114127456,
-                     "sha256":  "70b8d0979c03067a0cf19615416cbfef450d89b1b2b9764e69c8c9ffea2a102f"
+                     "version":  "1.0.4",
+                     "date":  "2026-12-12",
+                     "url":  "https://github.com/Shepardeon/terra-nova-release/releases/download/launcher-v1.0.4/TerraNovaLauncher.exe",
+                     "size":  114148304,
+                     "sha256":  "837b766f7cc46069aee5f1f4c4cbbecbda817d72ea1981f78fc811955095b14a"
                  }
 }
