@@ -2,6 +2,29 @@
 
 Jeu de colonisation entre amis, en ligne. Le launcher l'installe et le met à jour.
 
+## 1.1.0 (12 décembre 2026)
+
+### Nouveautés
+
+- Les Merveilles se construisent, une carte Savoir par tour : 1 Prestige visible de tous. En main, elles ne valent rien.
+- Fin de partie en réseau : le host ramène toute la table à la salle d'attente, avec le même code et les mêmes sièges.
+- Le décor des tuiles montre leur abondance : un mouton, un tas de briques, un filon ou une parcelle de blé par point, deux arbres en forêt.
+- L'île se choisit par un nombre ou un texte, avec un bouton pour la tirer au hasard. Aussi en partie locale.
+
+### Améliorations
+
+- Textes nets à toutes les résolutions.
+- Rendu du plateau en Vulkan, avec repli sur OpenGL.
+- Le numéro de la tuile reste visible sous les Pillards.
+- Merveilles construites affichées sur la carte de chaque joueur.
+- Rendement des emplacements masqué par défaut.
+- Le menu principal n'est plus limité à 30 images par seconde.
+
+### Corrections
+
+- Les noms ne sont plus coupés sur les cartes des joueurs.
+- Bords lissés sur les pastilles de couleur, les jetons et les dés.
+
 ## 1.0.1 (10 décembre 2026)
 
 ### Nouveautés
