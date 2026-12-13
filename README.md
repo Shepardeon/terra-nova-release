@@ -2,6 +2,29 @@
 
 Jeu de colonisation entre amis, en ligne. Le launcher l'installe et le met à jour.
 
+## 1.2.0-rc1 (13 décembre 2026)
+
+Version d'essai. Toute la table doit avoir la même version.
+
+### Nouveautés
+
+- Cinq nouvelles cartes : Caldeira, Quatre caps, Croissant, Isthme et Estuaire.
+- Nouvelle interface de partie : quatre coins autour d'une île bien plus grande. H masque l'interface.
+- Échanges sans fenêtre : les offres et les réponses sortent de la carte de chaque joueur.
+- Nouvelle salle d'attente, avec l'île de la partie au fond. Les invités voient tous les réglages.
+- « Prêt » pour chaque joueur : la partie part dès que tous le sont, sinon après un décompte.
+- Partie publique ou privée, au choix dans la salle d'attente.
+- Vol après les Pillards : le choix se fait sur l'île, par une bannière sur chaque victime.
+
+### Améliorations
+
+- Chaque île tirée au hasard porte un nom.
+- L'île du menu principal change de forme à chaque lancement.
+- Les bots et les civilisations d'une partie locale se règlent dans la salle d'attente.
+- Banque : le bouton affiche et prélève le coût exact.
+- Défausse, Abondance et Monopole se choisissent au-dessus de la main, plateau visible.
+- Nouveaux menus et nouvelles options, lisibles jusqu'à 150 %.
+
 ## 1.1.1 (13 décembre 2026)
 
 ### Améliorations
