@@ -2,6 +2,20 @@
 
 Jeu de colonisation entre amis, en ligne. Le launcher l'installe et le met à jour.
 
+## 1.1.1 (13 décembre 2026)
+
+### Améliorations
+
+- L'île est affichée plus grand, et se recadre quand des cartes Savoir arrivent en main.
+
+### Corrections
+
+- Rejouer la même île ne redonne plus les mêmes dés ni la même pioche.
+- Partie reprise : un joueur qui perd la connexion en salle d'attente garde son siège.
+- Le Marché et la fin de partie tiennent dans l'écran avec une interface à 125 % ou 150 %.
+- Banque : une ressource qui te manque reste en rouge au survol et une fois choisie.
+- Un raid ferme le Marché avant la défausse.
+
 ## 1.1.0 (12 décembre 2026)
 
 ### Nouveautés
